@@ -1,0 +1,371 @@
+@import url('https://fonts.googleapis.com/css2?family=Iceland&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+iframe{
+    width: 100%;
+}
+h1 ,p, li, label, section h1, aside{
+    text-align: center;
+}
+h1 ,p, li, label, details{
+    color: white;
+}
+button, input{
+    border-radius: 10px;
+}
+body, #navbar{
+  background: linear-gradient(to right, #000000, #0b3012);
+}
+body > h1{
+    margin-top: 6rem;
+    border-bottom: 1px solid grey;
+}
+svg{
+    width: 50px;
+    height: 50px;
+}
+#navbar{
+    position: fixed;
+    top: 0;
+    inset-inline: 0;
+    z-index: 100;
+}
+nav a, body h1{
+    font-family: "Iceland";
+}
+main{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 2rem;
+}
+section{
+    width: 70%;
+}
+section, aside{
+    padding-inline: 1rem;
+}
+section p{
+    font-family: "Roboto";
+}
+aside{
+    width: 30%;
+}
+.presentacion{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.presentacion img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.objetivos{
+    display: flex;
+    flex-direction: column;
+}
+.comentarios-seccion{
+    display: flex;
+    flex-direction: column;
+}
+.comentarios{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    width: 100%;
+    height: 80px;
+    border-radius: 20px;
+    color: black;
+    margin-bottom: 1rem;
+}
+.comentario{
+    text-align: center;
+    align-items: center;
+}
+.clips-torneo iframe, video{
+    margin-bottom: 1rem;
+    width: 100%;
+    border-radius: 20px;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+}
+table th, td{
+    color: white;
+    border: 1px solid green;
+} 
+.iniciar-sesion form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.iniciar-sesion form input{
+    margin-bottom: 1rem;
+}
+.lista-torneos{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.tarjeta-torneo{
+    display: flex;
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    align-items: flex-end;
+}
+.tarjeta-torneo img{
+    position: static;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.torneo-info{
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    container-type: size;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    width: 300px;
+    height: 50px;
+    background-color: rgb(14, 51, 16);
+    z-index: 10;
+    align-items: center;
+    justify-content: center;
+    transition: 70ms;
+}
+.mas-info{
+    display: none;
+}
+@container (height: 150px){
+    .mas-info{
+        margin-top: 20px;
+        display: block;
+        align-items: center;
+        align-content: center;
+        justify-content: center;
+    }
+}
+.torneo-info:hover{
+    height: 150px;
+}
+.mas-info:hover{
+    display: block;
+}
+.mas-info p{
+    text-align: center;
+}
+.contenedor-alta{
+    width: 100%;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+}
+.contenedor-alta form{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 1rem;
+    justify-items: center;
+    gap: 1rem;
+}
+#mod-evento, #listado-inscriptos{
+    width: 100%;
+    height: 500px;
+    margin-top: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+}
+.acciones{
+    align-items: center;
+}
+.lista-acciones{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+.lista-acciones button{
+    margin-top: 10px;
+}
+.ventana-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+}
+.modificar-form-container form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    justify-content: space-between;
+    justify-items: center;
+}
+.inputs-abm, .input-colab{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+}
+.patrocinadores-inscriptos{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.section-colab{
+    width: 100%;
+}
+.formulario-colab-container{
+    height: 400px;
+    margin-top: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+}
+.formulario-colab-container form{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 2rem;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+.colab-containter{
+    display: flex;
+    flex-direction: column;
+}
+#aporte-dinero, #aporte-trabajo, #aporte-difusion{
+    width: 400px;
+    height: 100%;
+    background: rgba(16, 1, 1, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    padding: 1rem;
+}
+footer{
+    margin-top: 1rem;
+    border-top: 1px solid whitesmoke;
+}
+@media screen and (max-width: 1012px){
+    .formulario-colab-container{
+        height: 700px;
+        margin-top: 0;
+    }
+    .formulario-colab-container form{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+@media screen and (max-width: 1420px){
+    section{
+        width: 50%;
+    }
+    .presentacion{
+        flex-wrap: wrap;
+    }
+    aside{
+        width: 50%;
+    }
+    .contenedor-alta{
+        height: 400px;
+        
+    }
+    .contenedor-alta form{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1f 1fr 1fr;
+    }
+    .lista-torneos{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        gap: 1rem;
+    }
+    .tarjeta-torneo{
+        width: 80%;
+    }
+    .torneo-info{
+        width: 170px;
+    }
+}
+@media  screen and (min-width: 900px) and (max-width: 956px) {
+    .torneo-info{
+        width: 150px;
+    }
+}
+@media screen and (max-width: 900px){
+    main{
+        flex-wrap: wrap;
+    }
+    section{
+        width: 100%;
+    }
+    .presentacion{
+        display: flex;
+        flex-direction: column;
+    }
+    aside{
+        width: 100%;
+    }
+    .formulario-colab-container{
+        height: 800px;
+    }
+    .lista-torneos{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+    .torneo-info{
+        width: 362px;
+    }
+}
+@media screen and (max-width: 830px){
+    .formulario-colab-container form{
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+    }
+    #aporte-dinero, #aporte-trabajo, #aporte-difusion{
+        width: 300px;
+        height: 100%;
+    }
+}
+@media screen and (max-width: 500px) {
+    .torneo-info{
+        width: 60%;
+    }
+    .contenedor-alta form{
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1f 1fr 1fr 1fr;
+    }
+    .contenedor-alta{
+        height: 600px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .modificar-form-container form{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+        justify-content: space-between;
+        justify-items: center;
+    }
+    #mod-evento, #listado-inscriptos{
+        height: 800px;
+}
+}

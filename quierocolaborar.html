@@ -1,0 +1,153 @@
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>Quiero Colaborar - CK7</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="./css/style.css">
+        <script src="./js/colab.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+        <link rel="icon" href="./multimedia/img/favicon/favicon.ico" type="image/x-icon">
+    </head>
+    <body>
+        <header>
+            <nav id="navbar" class="navbar navbar-expand-lg navbar-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M189-160q-60 0-102.5-43T42-307q0-9 1-18t3-18l84-336q14-54 57-87.5t98-33.5h390q55 0 98 33.5t57 87.5l84 336q2 9 3.5 18.5T919-306q0 61-43.5 103.5T771-160q-42 0-78-22t-54-60l-28-58q-5-10-15-15t-21-5H385q-11 0-21 5t-15 15l-28 58q-18 38-54 60t-78 22Zm3-80q19 0 34.5-10t23.5-27l28-57q15-31 44-48.5t63-17.5h190q34 0 63 18t45 48l28 57q8 17 23.5 27t34.5 10q28 0 48-18.5t21-46.5q0 1-2-19l-84-335q-7-27-28-44t-49-17H285q-28 0-49.5 17T208-659l-84 335q-2 6-2 18 0 28 20.5 47t49.5 19Zm348-280q17 0 28.5-11.5T580-560q0-17-11.5-28.5T540-600q-17 0-28.5 11.5T500-560q0 17 11.5 28.5T540-520Zm80-80q17 0 28.5-11.5T660-640q0-17-11.5-28.5T620-680q-17 0-28.5 11.5T580-640q0 17 11.5 28.5T620-600Zm0 160q17 0 28.5-11.5T660-480q0-17-11.5-28.5T620-520q-17 0-28.5 11.5T580-480q0 17 11.5 28.5T620-440Zm80-80q17 0 28.5-11.5T740-560q0-17-11.5-28.5T700-600q-17 0-28.5 11.5T660-560q0 17 11.5 28.5T700-520Zm-360 60q13 0 21.5-8.5T370-490v-40h40q13 0 21.5-8.5T440-560q0-13-8.5-21.5T410-590h-40v-40q0-13-8.5-21.5T340-660q-13 0-21.5 8.5T310-630v40h-40q-13 0-21.5 8.5T240-560q0 13 8.5 21.5T270-530h40v40q0 13 8.5 21.5T340-460Zm140-20Z"/></svg>
+                        <span>Juegos para Todos</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a id="boton-colab" class="nav-link active d-flex flex-column align-items-end" aria-current="page" href="quierocolaborar.html">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M475-160q4 0 8-2t6-4l328-328q12-12 17.5-27t5.5-30q0-16-5.5-30.5T817-607L647-777q-11-12-25.5-17.5T591-800q-15 0-30 5.5T534-777l-11 11 74 75q15 14 22 32t7 38q0 42-28.5 70.5T527-522q-20 0-38.5-7T456-550l-75-74-175 175q-3 3-4.5 6.5T200-435q0 8 6 14.5t14 6.5q4 0 8-2t6-4l136-136 56 56-135 136q-3 3-4.5 6.5T285-350q0 8 6 14t14 6q4 0 8-2t6-4l136-135 56 56-135 136q-3 2-4.5 6t-1.5 8q0 8 6 14t14 6q4 0 7.5-1.5t6.5-4.5l136-135 56 56-136 136q-3 3-4.5 6.5T454-180q0 8 6.5 14t14.5 6Zm-1 80q-37 0-65.5-24.5T375-166q-34-5-57-28t-28-57q-34-5-56.5-28.5T206-336q-38-5-62-33t-24-66q0-20 7.5-38.5T149-506l232-231 131 131q2 3 6 4.5t8 1.5q9 0 15-5.5t6-14.5q0-4-1.5-8t-4.5-6L398-777q-11-12-25.5-17.5T342-800q-15 0-30 5.5T285-777L144-635q-9 9-15 21t-8 24q-2 12 0 24.5t8 23.5l-58 58q-17-23-25-50.5T40-590q2-28 14-54.5T87-692l141-141q24-23 53.5-35t60.5-12q31 0 60.5 12t52.5 35l11 11 11-11q24-23 53.5-35t60.5-12q31 0 60.5 12t52.5 35l169 169q23 23 35 53t12 61q0 31-12 60.5T873-437L545-110q-14 14-32.5 22T474-80Zm-99-560Z"/></svg>
+                                    <span>Quiero Colaborar</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a id="boton-admin" class="nav-link active d-flex flex-column align-items-end" aria-current="page" href="admin.html">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-440q-59 0-99.5-40.5T340-580q0-59 40.5-99.5T480-720q59 0 99.5 40.5T620-580q0 59-40.5 99.5T480-440Zm0-80q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm0 440q-139-35-229.5-159.5T160-516v-244l320-120 320 120v244q0 152-90.5 276.5T480-80Zm0-400Zm0-315-240 90v189q0 54 15 105t41 96q42-21 88-33t96-12q50 0 96 12t88 33q26-45 41-96t15-105v-189l-240-90Zm0 515q-36 0-70 8t-65 22q29 30 63 52t72 34q38-12 72-34t63-52q-31-14-65-22t-70-8Z"/></svg>
+                                    <span id="nombre-boton-usuario">Admin</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>    
+        </header>
+        <h1>¿Queres colaborar con nuestra causa?</h1>
+        <main>
+            <section class="section-colab">
+                <article>
+                    <div class="formulario-colab-container">
+                        <form>
+                            <div class="input-colab">
+                                <label for="nombre" >Nombre</label>
+                                <input type="text" placeholder="Inserte Nombre" id="nombre">
+                            </div>
+                            <div class="input-colab">
+                                <label for="apellido">Apellido</label>
+                                <input type="text" placeholder="Inserte Apellido" id="apellido">
+                            </div>
+                            <div class="input-colab">
+                                <label for="coreo-electronico">Correo Electronico</label>
+                                <input type="text" placeholder="Inserte Correo Electronico" id="coreo-electronico">
+                            </div>
+                            <div class="input-colab">
+                                <label for="telefono">Numero de Teléfono</label>
+                                <input type="tel" placeholder="Inserte Telefono" id="telefono">
+                            </div>
+                            <div class="input-colab">
+                                <label for="dni">DNI</label>
+                                <input type="text" placeholder="Inserte su DNI" id="dni">
+                            </div>
+                            <div class="colab-containter">
+                                <p>Tipo de Colaboración</p>
+                                <label for="tipo-colab1">Dinero</label>
+                                <input type="radio" name="tipo-colab" id="colab1">
+                                <label for="tipo-colab2">Trabajo</label>
+                                <input type="radio" name="tipo-colab" id="colab2">
+                                <label for="tipo-colab3">Difusión</label>
+                                <input type="radio" name="tipo-colab" id="colab3">
+                            </div>
+                            <div id="aporte-dinero" class="d-none">
+                                <label for="monto">Monto</label>
+                                <input type="text" placeholder="Inserte Monto" id="monto">
+                                <div>
+                                    <label for="mensual">Mensual</label>
+                                    <input type="radio" id="mensual" name="tipo-aporte">
+                                    <label for="unico">Unico</label>
+                                    <input type="radio" id="unico" name="tipo-aporte">
+                                </div>
+                                <p>Medio de pago</p>
+                                <div>
+                                    <label for="mp">Mercado Pago</label>
+                                    <input type="radio" id="mp" name="metodo-pago">
+                                    <label for="tarjeta">Tarjeta</label>
+                                    <input type="radio" id="tarjeta" name="metodo-pago">
+                                </div>
+                                <input type="submit" value="Terminar Transaccion">
+                            </div>
+
+                            <div id="aporte-trabajo" class="d-none">
+                                <label for="puesto-input">Elige tu puesto</label>
+                                <input list="lista-puestos" name="puesto-trabajo" id="puesto-input"> 
+                                    <datalist id="lista-puestos">
+                                        <option value="Presentador">
+                                        <option value="Mantenimiento">
+                                        <option value="Organizador">
+                                        <option value="WebDev">
+                                    </datalist>
+                                </input>
+                                <label for="puesto-input-dispo">Disponibilidad</label>
+                                <input list="lista-dispo" name="dispo-hora" id="puesto-input-dispo"> 
+                                    <datalist id="lista-dispo">
+                                        <option value="Mañana">
+                                        <option value="Tarde">
+                                        <option value="Noche">
+                                    </datalist>
+                                </input>
+                                <div>
+                                    <label for="zona">Zona</label>
+                                    <input type="text" placeholder="Inserte zona de residencia" id="zona">
+                                </div>
+                                <div>
+                                    <label for="juego-plat">Juego/Plat.</label>
+                                    <input type="text" id="juego-plat" placeholder="Inserte plataforma o juego preferido">
+                                </div>
+                            </div>
+                            <div id="aporte-difusion" class="d-none">
+                                <p>Redes</p>
+                                <label for="instagram">Instagram</label>
+                                <input type="checkbox" name="" id="instagram">
+                                <label for="x">X</label>
+                                <input type="checkbox" name="" id="x">
+                                <label for="youtube">YouTube</label>
+                                <input type="checkbox" name="" id="yputube">
+                                <div>
+                                    <label for="frecuencia-difusion">Frecuencia</label>
+                                    <input list="frec-lista"  name="dispo-hora" id="frecuencia-difusion">
+                                    <datalist id="frec-lista"> 
+                                        <option value="Diaria">
+                                        <option value="Semanal">
+                                        <option value="Mensual">
+                                    </datalist>
+                                </div>
+                                <a href="./multimedia//img/colab/kit_prensa.jpg" target="_blank">Desarga tu Kit de Prensa</a>
+                            </div>
+                            <input type="submit" value="Colaborar">
+                        </form>
+
+                    </div>
+                </article>
+            </section>
+        </main>
+        <footer>
+            <p>Alumno: Lucas Iván Serrano - DNI: 44004791</p>
+        </footer>
+    </body>
+</html>

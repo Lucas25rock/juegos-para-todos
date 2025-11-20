@@ -1,0 +1,181 @@
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>GameHub Solidario - CK7</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="./css/style.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+        <script src="./js/app.js" defer></script>
+        <link rel="icon" href="./multimedia/img/favicon/favicon.ico" type="image/x-icon">
+    </head>
+    <body>
+        <header>
+            <nav id="navbar" class="navbar navbar-expand-lg navbar-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M189-160q-60 0-102.5-43T42-307q0-9 1-18t3-18l84-336q14-54 57-87.5t98-33.5h390q55 0 98 33.5t57 87.5l84 336q2 9 3.5 18.5T919-306q0 61-43.5 103.5T771-160q-42 0-78-22t-54-60l-28-58q-5-10-15-15t-21-5H385q-11 0-21 5t-15 15l-28 58q-18 38-54 60t-78 22Zm3-80q19 0 34.5-10t23.5-27l28-57q15-31 44-48.5t63-17.5h190q34 0 63 18t45 48l28 57q8 17 23.5 27t34.5 10q28 0 48-18.5t21-46.5q0 1-2-19l-84-335q-7-27-28-44t-49-17H285q-28 0-49.5 17T208-659l-84 335q-2 6-2 18 0 28 20.5 47t49.5 19Zm348-280q17 0 28.5-11.5T580-560q0-17-11.5-28.5T540-600q-17 0-28.5 11.5T500-560q0 17 11.5 28.5T540-520Zm80-80q17 0 28.5-11.5T660-640q0-17-11.5-28.5T620-680q-17 0-28.5 11.5T580-640q0 17 11.5 28.5T620-600Zm0 160q17 0 28.5-11.5T660-480q0-17-11.5-28.5T620-520q-17 0-28.5 11.5T580-480q0 17 11.5 28.5T620-440Zm80-80q17 0 28.5-11.5T740-560q0-17-11.5-28.5T700-600q-17 0-28.5 11.5T660-560q0 17 11.5 28.5T700-520Zm-360 60q13 0 21.5-8.5T370-490v-40h40q13 0 21.5-8.5T440-560q0-13-8.5-21.5T410-590h-40v-40q0-13-8.5-21.5T340-660q-13 0-21.5 8.5T310-630v40h-40q-13 0-21.5 8.5T240-560q0 13 8.5 21.5T270-530h40v40q0 13 8.5 21.5T340-460Zm140-20Z"/></svg>
+                        <span>Juegos para Todos</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a id="boton-colab" class="nav-link active d-flex flex-column align-items-end" aria-current="page" href="quierocolaborar.html">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M475-160q4 0 8-2t6-4l328-328q12-12 17.5-27t5.5-30q0-16-5.5-30.5T817-607L647-777q-11-12-25.5-17.5T591-800q-15 0-30 5.5T534-777l-11 11 74 75q15 14 22 32t7 38q0 42-28.5 70.5T527-522q-20 0-38.5-7T456-550l-75-74-175 175q-3 3-4.5 6.5T200-435q0 8 6 14.5t14 6.5q4 0 8-2t6-4l136-136 56 56-135 136q-3 3-4.5 6.5T285-350q0 8 6 14t14 6q4 0 8-2t6-4l136-135 56 56-135 136q-3 2-4.5 6t-1.5 8q0 8 6 14t14 6q4 0 7.5-1.5t6.5-4.5l136-135 56 56-136 136q-3 3-4.5 6.5T454-180q0 8 6.5 14t14.5 6Zm-1 80q-37 0-65.5-24.5T375-166q-34-5-57-28t-28-57q-34-5-56.5-28.5T206-336q-38-5-62-33t-24-66q0-20 7.5-38.5T149-506l232-231 131 131q2 3 6 4.5t8 1.5q9 0 15-5.5t6-14.5q0-4-1.5-8t-4.5-6L398-777q-11-12-25.5-17.5T342-800q-15 0-30 5.5T285-777L144-635q-9 9-15 21t-8 24q-2 12 0 24.5t8 23.5l-58 58q-17-23-25-50.5T40-590q2-28 14-54.5T87-692l141-141q24-23 53.5-35t60.5-12q31 0 60.5 12t52.5 35l11 11 11-11q24-23 53.5-35t60.5-12q31 0 60.5 12t52.5 35l169 169q23 23 35 53t12 61q0 31-12 60.5T873-437L545-110q-14 14-32.5 22T474-80Zm-99-560Z"/></svg>
+                                    <span>Quiero Colaborar</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a id="boton-admin" class="nav-link active d-flex flex-column align-items-end" aria-current="page" href="admin.html">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-440q-59 0-99.5-40.5T340-580q0-59 40.5-99.5T480-720q59 0 99.5 40.5T620-580q0 59-40.5 99.5T480-440Zm0-80q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm0 440q-139-35-229.5-159.5T160-516v-244l320-120 320 120v244q0 152-90.5 276.5T480-80Zm0-400Zm0-315-240 90v189q0 54 15 105t41 96q42-21 88-33t96-12q50 0 96 12t88 33q26-45 41-96t15-105v-189l-240-90Zm0 515q-36 0-70 8t-65 22q29 30 63 52t72 34q38-12 72-34t63-52q-31-14-65-22t-70-8Z"/></svg>
+                                    <span id="nombre-boton-usuario">Admin</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>    
+        </header>
+        <h1>Juegos Para Todos - Juego para los que necesitan más</h1>
+        <main>
+            <section>
+                <article class="presentacion">
+                    <div class="tarjeta-1">
+                        <img src="./multimedia/img/index/portada/portada.jpg" alt="Portada-GameHub-Solidario">
+                    </div>
+                    <div class="tarjeta-1">
+                        <h1>Nuestra misión es</h1>
+                        <p>Unir la pasión por los videojuegos con el compromiso social, organizando torneos de alta calidad para recaudar donaciones esenciales (alimentos, juguetes, útiles o fondos) y entregarlas a comedores y ONG locales, transformando el juego en una fuerza para el bien de nuestra comunidad.</p>
+                        <h1>Nuestros objetivos son:</h1>
+                        <div class="objetivos">
+                            <ul>
+                                <li>Maximizar la Recaudación: Organizar al menos 12 torneos anuales exitosos para alcanzar una meta trimestral de donaciones (ej. 500 kg de alimentos o 100 unidades de juguetes/útiles), beneficiando directamente a las entidades locales.</li>
+                                <li>Expandir la Participación: Aumentar en un 25% la base de jugadores activos y sumar al menos 5 nuevos miembros al staff de voluntarios en los próximos 6 meses</li>
+                                <li>Diversificar la Base de Apoyo: Establecer al menos una alianza con una empresa o streamer por semestre para asegurar recursos adicionales y aumentar el alcance de las campañas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <h1>Torneos en curso</h1>
+                <article class="lista-torneos">
+                    <div class="tarjeta-torneo" id="game1">
+                        <div class="torneo-info">
+                            <p>Dragon Ball Z - Budokai Tenkaichi 3</p>
+                            <div class="mas-info">
+                                <a href="quierocolaborar.html"><button class="bg-primary">Quiero Colaborar</button></a>
+                            </div>
+                        </div>
+                        <img src="./multimedia/img/index/torneos/t1.png" alt="GameHub - Torneo Solidario 1">
+                    </div>
+                    <div class="tarjeta-torneo">
+                        <div class="torneo-info">
+                            <p>Mortal Kombat - DeathMatch Masters</p>
+                            <div class="mas-info">
+                                <a href="quierocolaborar.html"><button class="bg-primary">Quiero Colaborar</button></a>
+                            </div>
+                        </div>
+                        <img src="./multimedia/img/index/torneos/t2.png" alt="GameHub - Torneo Solidario 2">
+                    </div>
+                    <div class="tarjeta-torneo">
+                        <div class="torneo-info">
+                            <p id="game2">Sonic the Hedgehog 2 - Gotta Go Fast</p>
+                            <div class="mas-info">
+                                <a href="quierocolaborar.html"><button class="bg-primary">Quiero Colaborar</button></a>
+                            </div>
+                        </div>
+                        <img src="./multimedia/img/index/torneos/t3.png" alt="GameHub - Torneo Solidario 3">
+                    </div>
+                </article>
+                <article class="reglas">
+                    <h1>Reglamento</h1>
+                    <p>Te explicamos algunas reglas</p>
+                    <ul>
+                        <li>Donación Requerida: La inscripción es gratuita, pero se requiere una donación mínima (alimentos, útiles, juguetes, o un fondo monetario) según lo especificado para cada evento, para validar la participación</li>
+                        <li> Cuentas: Los participantes deben jugar utilizando su propia cuenta de juego (ID/Gamertag) registrada. El smurfing (uso de cuentas secundarias para jugar en divisiones inferiores) está prohibido</li>
+                        <li>Pruebas de Victoria: En caso de disputa sobre el resultado, ambos jugadores deben proporcionar capturas de pantalla o grabaciones del marcador final. Sin evidencia, el staff decidirá el resultado o pedirá la repetición del juego</li>
+                        <li>Conexión a Internet: Cada jugador es responsable de su propia conexión. Las desconexiones o problemas técnicos personales no resultarán en la repetición del partido.</li>
+                    </ul>
+                </article>
+            </section>
+            <aside>
+                <h1>Iniciar Sesion - Admin</h1>
+                <article class="iniciar-sesion">
+                    <form id="login-form">
+                        <input type="text" id="nombre-usuario" placeholder="Inserte usuario" required>
+                        <input type="password" id="clave-usuario" placeholder="Inserte contraseña" required>
+                        <input type="submit" value="Iniciar Sesion" id="iniciar-sesion">
+                    </form>
+                </article>
+                <h1>Clips destacados</h1>
+                <article class="clips-torneo">
+                    <video src="./multimedia/video/clips/clip1.mp4" controls></video>
+                </article>
+                <article>
+                    <video src="./multimedia/video/clips/clip2.mp4" controls></video>
+                </article>
+                <h1>Ranking - TOP 5</h1>
+                <article class="top-5">
+                    <table>
+                        <tr>
+                            <th>Juego</th>
+                            <th>Puntos</th>
+                            <th>Nickname</th>
+                        </tr>
+                        <tr>
+                            <td>Guitar Hero III</td>
+                            <td>5.000.000</td>
+                            <td>CyberKYD</td>
+                        </tr>
+                        <tr>
+                            <td>Counter-Strike 1.6</td>
+                            <td>100 Kills P/Ronda</td>
+                            <td>Sakamoto</td>
+                        </tr>
+                        <tr>
+                            <td>Mortal Kombat 11</td>
+                            <td>Master Match - Ganado</td>
+                            <td>Hunter172</td>
+                        </tr>
+                        <tr>
+                            <td>King Of Fighters 02'</td>
+                            <td>Master Match - Ganado</td>
+                            <td>Wreckd777</td>
+
+                        </tr>
+                        <tr>
+                            <td>Minecraft</td>
+                            <td>Campaña Record: 10m 5s</td>
+                            <td>Asesyber</td>
+                        </tr>
+                    </table>
+                </article>
+                <h1>Comentarios de la gente</h1>
+                <article class="comentarios-seccion">
+                    <div class="comentarios">
+                        <div class="foto-perfil">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M320-400h320v-22q0-44-44-71t-116-27q-72 0-116 27t-44 71v22Zm160-160q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560ZM80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240L80-80Zm126-240h594v-480H160v525l46-45Zm-46 0v-480 480Z"/></svg>
+                        </div>
+                        <div class="comentario">
+                            <p>"Gracias a ganar los DeathMatch de Mortal Kombat pude construir mi primera casa"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="comentarios">
+                        <div class="comentario">
+                            <p>"Agradezco mucho este torneo, gracias a los premios puedo ser univeritario pagando costos de lo que necesito"</p>
+                        </div>
+                        <div class="foto-perfil">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M320-400h320v-22q0-44-44-71t-116-27q-72 0-116 27t-44 71v22Zm160-160q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560ZM80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240L80-80Zm126-240h594v-480H160v525l46-45Zm-46 0v-480 480Z"/></svg>
+                        </div>
+                    </div>
+                </article>
+            </aside>
+        </main>
+        <footer>
+            <p>Alumno: Lucas Iván Serrano - DNI: 44004791</p>
+        </footer>
+    </body>
+</html>
